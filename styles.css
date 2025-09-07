@@ -1,0 +1,86 @@
+:root{
+  --bg1:#0f172a; --bg2:#1e293b; --card:#0b1220aa; --text:#e5e7eb;
+  --muted:#94a3b8; --brand:#22d3ee; --accent:#a78bfa; --danger:#ef4444;
+  --ring: 0 0 0 3px rgba(34,211,238,.25);
+  --radius: 18px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;font-family:Inter,system-ui,Segoe UI,Roboto,Arial}
+.bg{
+  background: radial-gradient(1200px 800px at 10% 10%, #13203e 0, #0a0f1e 40%, #05070d 100%), linear-gradient(135deg, #0b1220, #0a0d18);
+  color:var(--text);
+}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+.topbar{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:14px 22px;border-bottom:1px solid #1f2937;background:linear-gradient(180deg,#0b1220cc,#0b122000);
+  position:sticky;top:0;backdrop-filter: blur(8px);z-index:5;
+}
+.brand{margin:0;font-weight:800;letter-spacing:.5px}
+.logo-slot{width:160px;height:48px;border:2px dashed #334155;border-radius:12px}
+.container{max-width:1100px;margin:28px auto;padding:0 16px}
+.container.narrow{max-width:800px}
+.card{
+  background:linear-gradient(180deg,#0f162a77,#0f162a33);border:1px solid #1f2a44;border-radius:var(--radius);padding:18px 20px;
+  box-shadow: 0 8px 30px rgba(0,0,0,.35);
+}
+.hidden{display:none}
+.row{display:flex;gap:12px;align-items:center}
+.row.between{justify-content:space-between}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin-bottom:18px}
+.button{
+  background:linear-gradient(180deg,#1bdde8,#17b1f0);border:none;color:#001018;padding:10px 16px;border-radius:12px;font-weight:700;cursor:pointer;
+  box-shadow:0 8px 18px rgba(34,211,238,.35);
+}
+.button:hover{filter:brightness(.96)}
+.button.secondary{background:linear-gradient(180deg,#c89bff,#9a83ff);color:#100028}
+.button.block{width:100%}
+.button.small{padding:8px 12px;font-size:.9rem}
+.chip{
+  background:#0b1228;border:1px solid #24314f;padding:8px 12px;border-radius:999px;color:var(--text);cursor:pointer
+}
+.chip.danger{background:#2b0f12;border-color:#642428;color:#fecaca}
+.input{
+  width:100%;padding:12px;border-radius:12px;border:1px solid #27324d;background:#0a1225;color:var(--text);
+  outline:none;transition:.15s
+}
+.input:focus{box-shadow:var(--ring);border-color:#2ecfe8}
+.form{display:grid;gap:12px}
+.form-inline{display:flex;gap:10px;margin-bottom:12px}
+label span{display:block;margin-bottom:6px}
+.link{font-weight:600}
+.muted{color:var(--muted)}
+.small{font-size:.9rem}
+.center{text-align:center}
+.tag{
+  font-size:.7rem;background:linear-gradient(180deg,#c5fff9,#b5ffe6);color:#003037;padding:4px 8px;border-radius:999px;margin-left:8px
+}
+.profile{display:flex;gap:16px;align-items:center}
+.avatar{width:76px;height:76px;border-radius:50%;object-fit:cover;border:2px solid #1f2a44}
+.list{list-style:none;padding-left:0;margin:0}
+.list li{padding:8px 0;border-bottom:1px dashed #22315a}
+.tableWrap{overflow:auto;max-height:260px;border-radius:12px;border:1px solid #1f2a44;margin-top:12px}
+.table{width:100%;border-collapse:collapse}
+.table th,.table td{padding:8px 10px;border-bottom:1px solid #17203a;text-align:left;font-size:.95rem}
+.qr{margin-top:12px;background:#fff;border-radius:12px;padding:8px}
+.qrbox{border:1px dashed #29406d;border-radius:12px;min-height:220px;display:flex;align-items:center;justify-content:center;margin-bottom:10px;background:#0b1226}
+.stack{display:grid;gap:10px}
+.card .details{margin-top:10px}
+.switch{display:flex;align-items:center;gap:8px}
+.greet h2{margin:0}
+.chatbox{
+  background:#070c18;border:1px solid #1b2946;border-radius:14px;min-height:200px;max-height:320px;overflow:auto;padding:12px;margin-bottom:10px
+}
+.msg{display:flex;gap:10px;margin:10px 0}
+.msg .bubble{
+  padding:10px 12px;border-radius:14px;max-width:72%;
+}
+.msg.user .bubble{background:#16243f;border:1px solid #28406b}
+.msg.bot .bubble{background:#132b2d;border:1px solid #244043}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips .chip.active{outline:3px solid #22d3ee55}
+.table .ok{color:#34d399}
+.table .warn{color:#fbbf24}
+.table .bad{color:#f87171}

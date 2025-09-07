@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Addentify — Smart Attendance</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body class="bg">
+  <header class="topbar">
+    <div class="logo-slot" title="Place your logo here">
+      <!-- Put your <img src="assets/logo.png" alt="Addentify logo"> here later -->
+    </div>
+    <h1 class="brand">Addentify</h1>
+    <div></div>
+  </header>
+
+  <main class="container">
+    <!-- Step 1: Language selection -->
+    <section id="lang-section" class="card">
+      <h2 data-i18n="choose_language">Choose your language</h2>
+      <div class="grid">
+        <!-- Popular Indian languages -->
+        <button class="chip" data-lang="en">English</button>
+        <button class="chip" data-lang="hi">हिन्दी (Hindi)</button>
+        <button class="chip" data-lang="bn">বাংলা (Bengali)</button>
+        <button class="chip" data-lang="te">తెలుగు (Telugu)</button>
+        <button class="chip" data-lang="mr">मराठी (Marathi)</button>
+        <button class="chip" data-lang="ta">தமிழ் (Tamil)</button>
+        <button class="chip" data-lang="gu">ગુજરાતી (Gujarati)</button>
+        <button class="chip" data-lang="kn">ಕನ್ನಡ (Kannada)</button>
+        <button class="chip" data-lang="ml">മലയാളം (Malayalam)</button>
+        <button class="chip" data-lang="pa">ਪੰਜਾਬੀ (Punjabi)</button>
+        <button class="chip" data-lang="ur">اردو (Urdu)</button>
+      </div>
+    </section>
+
+    <!-- Step 2: Role selection -->
+    <section id="role-section" class="card hidden">
+      <h2 data-i18n="continue_as">Continue as</h2>
+      <div class="row">
+        <button class="button" data-role="teacher" data-i18n="teacher">Teacher</button>
+        <button class="button secondary" data-role="student" data-i18n="student">Student</button>
+      </div>
+    </section>
+
+    <!-- Step 3: Login -->
+    <section id="login-section" class="card hidden">
+      <h2 data-i18n="login">Login</h2>
+      <form id="login-form" class="form">
+        <label>
+          <span data-i18n="email">Email</span>
+          <input type="email" name="email" required placeholder="you@college.edu">
+        </label>
+        <label>
+          <span data-i18n="password">Password</span>
+          <input type="password" name="password" required placeholder="••••••••">
+        </label>
+        <div class="row between">
+          <label class="switch">
+            <input type="checkbox" name="remember">
+            <span data-i18n="remember_me">Remember me</span>
+          </label>
+          <a href="#" class="link" onclick="alert('Ask admin to reset.'); return false;" data-i18n="forgot">Forgot password?</a>
+        </div>
+        <button class="button block" type="submit" data-i18n="continue">Continue</button>
+      </form>
+      <p class="muted" data-i18n="login_note">
+        (Demo mode: any email + password will “log in”.)
+      </p>
+    </section>
+
+    <footer class="muted center">
+      <small>© <span id="year"></span> Team Genesis — All rights reserved.</small>
+    </footer>
+  </main>
+
+  <script src="assets/i18n.js"></script>
+  <script src="assets/app.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
